@@ -1,0 +1,2 @@
+Welcome to the our-swift-sample-codes wiki!
+{{test}}
